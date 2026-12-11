@@ -1,1 +1,78 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess — Number Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <div class="brand">GUESS<span>.</span></div>
+    <div class="header-label">A NUMBER GAME / 001</div>
+</header>
+
+<main>
+    <div class="eyebrow">THE DAILY CHALLENGE</div>
+
+    <h1>Think you can<br>guess the <span>number?</span></h1>
+
+    <p class="subtitle">
+        I'm thinking of a number between 1 and 50.
+        Can you find it?
+    </p>
+
+    <section class="game-card">
+
+        <div class="stats">
+            <span>YOUR ATTEMPTS</span>
+            <strong>{{ attempts }}</strong>
+        </div>
+
+        <form method="POST">
+            <label for="guess">ENTER YOUR GUESS</label>
+
+            <input
+                type="number"
+                id="guess"
+                name="guess"
+                min="1"
+                max="50"
+                placeholder="00"
+                required
+                {% if won %}disabled{% endif %}
+            >
+
+            <button type="submit" {% if won %}disabled{% endif %}>
+                Make a guess <span>→</span>
+            </button>
+        </form>
+
+        <div class="feedback">
+            {{ message }}
+        </div>
+
+        <form method="POST">
+            <button class="restart" name="action" value="restart">
+                ↻ Start a new game
+            </button>
+        </form>
+
+    </section>
+
+    <footer>
+    <span>TAKE YOUR TIME.</span>
+    <span>HAVE FUN.</span>
+    </footer>
+
+    <div class="creator">
+        CREATED BY <span>JAI SURYA MURARI DAMERLA</span>
+    </div>
+</main>
+
+</body>
+</html>
