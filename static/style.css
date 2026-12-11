@@ -1,1 +1,221 @@
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111111;
+    color: #eeeeea;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    height: 75px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292929;
+}
+
+.brand {
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.brand span,
+h1 span {
+    color: #c5f36b;
+}
+
+.header-label,
+.eyebrow,
+label,
+.stats span,
+footer {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #858585;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 650px;
+    margin: 110px auto 0;
+    padding: 0 24px;
+}
+
+.eyebrow {
+    color: #c5f36b;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 66px);
+    line-height: 1.08;
+    letter-spacing: -4px;
+    font-weight: 700;
+}
+
+.subtitle {
+    color: #929292;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 22px 0 38px;
+    max-width: 390px;
+}
+
+/* GAME CARD */
+.game-card {
+    background: #1b1b1b;
+    border: 1px solid #303030;
+    border-radius: 5px;
+    padding: 30px;
+}
+
+/* ATTEMPTS */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #333;
+}
+
+.stats strong {
+    font-size: 22px;
+    color: #c5f36b;
+}
+
+/* INPUT */
+label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    background: #111;
+    border: 1px solid #393939;
+    padding: 18px;
+    color: white;
+    font-size: 25px;
+    border-radius: 3px;
+    outline: none;
+    font-family: inherit;
+}
+
+input:focus {
+    border-color: #c5f36b;
+}
+
+input::placeholder {
+    color: #555;
+}
+
+/* GUESS BUTTON */
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.game-card form button[type="submit"] {
+    width: 100%;
+    padding: 17px;
+    background: #c5f36b;
+    border: none;
+    margin-top: 14px;
+    color: #111;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    transition: background 0.2s;
+}
+
+.game-card form button:hover {
+    background: #d7ff91;
+}
+
+.game-card button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* FEEDBACK */
+.feedback {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+    color: #c5f36b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RESTART BUTTON */
+.restart {
+    background: transparent;
+    color: #999;
+    border: none;
+    font-size: 12px;
+    margin-top: 25px;
+    transition: color 0.2s;
+}
+
+.restart:hover {
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 35px;
+}
+
+/* CREATOR CREDIT */
+.creator {
+    text-align: center;
+    margin-top: 22px;
+    padding-bottom: 25px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #666;
+}
+
+.creator span {
+    color: #c5f36b;
+    font-weight: 600;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    header {
+        padding: 0 6%;
+    }
+
+    main {
+        margin-top: 75px;
+    }
+
+    h1 {
+        letter-spacing: -2px;
+    }
+
+    .game-card {
+        padding: 22px;
+    }
+
+    .header-label {
+        font-size: 8px;
+    }
+}
 
